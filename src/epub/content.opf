@@ -31,15 +31,15 @@
 		<dc:title id="title">The House of the Arrow</dc:title>
 		<meta property="file-as" refines="#title">House of the Arrow, The</meta>
 		<dc:subject id="subject-1">Detective and mystery stories</dc:subject>
-		<dc:subject id="subject-2">Fiction</dc:subject>
-		<dc:subject id="subject-3">Inheritance and succession--Fiction</dc:subject>
-		<dc:subject id="subject-4">Murder--Investigation--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85037269</meta>
+		<dc:subject id="subject-2">Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85048050</meta>
+		<dc:subject id="subject-3">Inheritance and succession--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008104235</meta>
+		<dc:subject id="subject-4">Murder--Investigation--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008107761</meta>
 		<meta property="schema:genre">Fiction</meta>
